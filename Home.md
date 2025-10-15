@@ -1,4 +1,5 @@
 Welcome to the Quiz wiki!
+
 "music man": "You and I will be making music together for a long, long time.",
 
 "foxy": "Yarrg, I came for ye booty, that be treasure ya' know...",
